@@ -1,0 +1,24 @@
+These three are cloud service models. They differ in how much the provider manages versus how much you manage.
+
+IaaS (Infrastructure as a Service)
+The provider gives you raw computing resources: virtual machines, storage, and networking. You manage the OS, middleware, runtime, and your applications.
+
+Examples: AWS EC2, Google Compute Engine, Azure Virtual Machines
+Best for: teams needing maximum control, custom environments, or lift-and-shift migrations
+
+PaaS (Platform as a Service)
+The provider manages the infrastructure, OS, and runtime. You just deploy and manage your code and data.
+
+Examples: Heroku, Google App Engine, Azure App Service, AWS Elastic Beanstalk
+Best for: developers who want to build and ship apps without handling servers
+
+SaaS (Software as a Service)
+The provider manages everything, and you just use the finished application, usually through a browser.
+
+Examples: Gmail, Salesforce, Slack, Microsoft 365
+Best for: end users who need a ready-to-use tool
+
+
+
+-In this case, the Kijanikiosk platfrom would use Infrastructure as a Service . Arguing that we want the most control over our platform wanting to manage the OS,data ,runtime  despite it havng the most effort
+
