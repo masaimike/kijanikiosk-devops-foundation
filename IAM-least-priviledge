@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyDynamoDBPaymentsWrites",
+      "Effect": "Deny",
+      "Action": [
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:BatchWriteItem",
+        "dynamodb:TransactWriteItems"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:af-south-1:123456789012:table/shop-payments",
+        "arn:aws:dynamodb:af-south-1:123456789012:table/shop-payments/index/*"
+      ]
+    }
+  ]
+}
+
+
+
+-This policy prevents writes to a dynamodb payments table 

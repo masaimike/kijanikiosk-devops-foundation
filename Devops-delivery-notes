@@ -1,0 +1,20 @@
+In DevOps, "flow" is how work moves from idea to production, and feedback and learning are what keep that movement healthy. This is the Three Ways model from The Phoenix Project and The DevOps Handbook.
+
+Flow
+Work moves smoothly left to right through the pipeline: commit, build, test, deploy. You get there by keeping batch sizes small, limiting work in progress, automating handoffs, and removing bottlenecks. Flow appears as short lead times and frequent, low-drama deployments.
+
+Feedback
+Feedback flows right to left, from production back to developers, and it needs to be fast. Examples:
+
+CI test results within minutes of a commit
+Monitoring, alerts, and observability after deploy
+Canary releases and feature flags showing real user impact
+Code review and incident signals
+
+The shorter the loop, the cheaper the fix.
+
+Learning
+Learning is what you do with that feedback: blameless postmortems, retrospectives, experiments, and turning lessons into new automated checks or runbooks. It also means deliberately practicing failure (chaos engineering, game days) so the system and team improve over time.
+
+How they connect
+Fast flow gets changes out, fast feedback tells you whether they worked, and continual learning makes the next change safer and faster. Each cycle improves the others

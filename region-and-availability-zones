@@ -1,0 +1,8 @@
+Region Deployment and Muli-availability zone resiliency
+======================================================
+
+Deployment of the Kijanikiosk platform is takes place in the AWS africa region - Capetown which has the lowest latency (67ms)
+AWS also has an edgelocation in Nairobi . 
+Capetown has 3 availability-zones available allowing the Kijanikiosk platform to deploy with multi-az ensuring resilience of the Platform.
+
+We will not be deploying Multi-region as the paltform has not grown enough as well as avoiding costs going high.
